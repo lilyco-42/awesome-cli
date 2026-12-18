@@ -76,6 +76,25 @@ yt-dlp --cookies-from-browser chrome --cookies cookies.txt --skip-download "URL"
 
 > ⚠️ cookies 等于账号登录态，切勿提交到 git。
 
+## cookies 导入工具（`tools/`）
+
+从浏览器 DevTools 复制的 cookie 字符串 → `cookies.txt` 或独立 Chrome 用户目录：
+
+```bash
+# cookie 走 stdin，不进 shell 历史
+printf '%s' 'SESSDATA=...;bili_jct=...;DedeUserID=...' \
+  | node tools/cookie-import.mjs --domain .bilibili.com --to txt --out cookies.txt
+
+# 或写进一个独立 Chrome profile（给 puppeteer-core 自动化用）
+printf '%s' 'SESSDATA=...;bili_jct=...' \
+  | node tools/cookie-import.mjs --domain .bilibili.com --to profile --profile ~/.buildtmp/bili-profile
+```
+
+- 支持含 JSON 的值（如 `bmg_af_sc={"none":{...}}`）里的分号。
+- `--to txt` 输出权限 0600 的 Netscape 格式，yt-dlp / curl / gallery-dl 直接可用。
+- `--to profile` 需要 `puppeteer-core`（`npm i -g puppeteer-core` 并在本目录 `npm link puppeteer-core`）。
+- 已实测：B站 cookies 导入后 `yt-dlp --cookies cookies.txt --list-subs` 能看到登录后才有的 `ai-zh` 字幕。
+
 ## 本机实测结果（2026-12-18，Linux，Chrome cookies）
 
 | 平台 | 工具 | 命令 | 结果 |

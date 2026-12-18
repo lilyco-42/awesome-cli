@@ -3,3 +3,6 @@ cookies.txt
 .redbook/
 .env
 node_modules/
+profile*/
+*.cookie
+*.cookies
