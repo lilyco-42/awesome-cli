@@ -95,3 +95,7 @@ yt-dlp --cookies-from-browser chrome --cookies cookies.txt --skip-download "URL"
 ## 如何贡献
 
 按平台分类补条目：`平台 | 工具名 | 链接 | 一句话说明 | 状态`。
+
+## 介绍视频
+
+`awesome-cli-video` 工程（Remotion，16:9 + 9:16）制作了一版 CLI 工具合集介绍片。
