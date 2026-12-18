@@ -99,4 +99,4 @@ yt-dlp --cookies-from-browser chrome --cookies cookies.txt --skip-download "URL"
 ## 介绍视频
 
 `awesome-cli-video` 工程（Remotion，16:9 + 9:16）制作了一版 CLI 工具合集介绍片。
-16:9 版已投稿 B站：https://space.bilibili.com/450979843（稿件名「awesome-cli：B站/抖音/快手/小红书/YouTube/X 的 CLI 工具合集」）。
+16:9 版已投稿 B站：https://space.bilibili.com/450979843 · YouTube：https://youtu.be/ZDHig9ok3XA（稿件名「awesome-cli：B站/抖音/快手/小红书/YouTube/X 的 CLI 工具合集」）。
