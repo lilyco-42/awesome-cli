@@ -90,7 +90,7 @@ yt-dlp --cookies-from-browser chrome --cookies cookies.txt --skip-download "URL"
 | X | twitter CLI | `twitter whoami` | ❌ 无法解密 Chrome cookies（系统 keyring 未解锁） |
 
 > 备注：抖音/快手需要更新鲜的 cookies 或专用工具（TikTokDownloader / KS-Downloader）才能稳定下载；YouTube 的 n-challenge 在此环境未解决。
-> 点赞、评论、发帖等写操作未执行（会影响真实账号，需用户明确同意）。
+> 写操作实测（小红书，登录账号 Lilyco42）：点赞 ✅ / 取消点赞 ✅ / 回复评论 ✅ / 渲染图文卡片 ✅（需 `CHROME_PATH`）/ 发布笔记 ❌（图片上传成功但发布触发验证码 type=124）。
 
 ## 如何贡献
 
