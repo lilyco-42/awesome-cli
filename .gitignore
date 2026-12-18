@@ -1,0 +1,5 @@
+cookies.txt
+*.session
+.redbook/
+.env
+node_modules/
